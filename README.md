@@ -1,9 +1,7 @@
 # EXPERIMENT--01-ALP-FOR-8086
-## Name :
-## Roll no :
-## Date of experiment :
-
-
+## Name : PON SARAVANA PANDIAN B
+## Roll no : 212225230207
+## Date of experiment : 03.12.2026
 
 
 
@@ -76,26 +74,114 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 ## Programs for arithmetic  operations (16 bit)
+ADD:
+~~~
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+add ax,bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
+SUBTRACT:
+~~~
+Org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+sub ax,bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
 
-
-
+MULTIPLY:
+~~~
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+mul bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
+DIVIDE:
+~~~
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+div bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
 ## Output  
 
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 105147" src="https://github.com/user-attachments/assets/6db5962b-1eac-4842-9733-cd9bdc0cfd59" />
 
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 104926" src="https://github.com/user-attachments/assets/ae4a4bcb-e6dd-46d3-a856-9ac1360b3bc0" />
 
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 104728" src="https://github.com/user-attachments/assets/40dc9461-d54d-489e-9d78-913335bf2909" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-05 104529" src="https://github.com/user-attachments/assets/8e2fd97e-32f6-4322-bad1-126e4e6cf0a7" />
 
 
 ## Programs for logical  operations (16 bit)
 
+AND:
+~~~
+ORG 100H
+MOV AX,[1100H ]
+MOU BX,[1102H]
+AND AX, BX
+MOV [1200H], AX
+HLT
+~~~
+OR:
+~~~
+ORG 100H
 
+MOV AX, [1100H ]
+MOU BX, [1102H]
+OR AX, BX
+MOU [1200H], AX
 
+HLT
+~~~
+XOR:
+~~~
+ORG 100H
+
+MOV AX, [1100H ]
+MOU BX, [1102H]
+XOR AX, BX
+MOV [1200H], AX
+
+HLT
+~~~
+NOT:
+~~~
+ORG 100H
+
+MOU AX, [1100H]
+NOT AX
+MOV [1200H], AX
+
+HLT
+~~~
 ## Output  
 
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141336" src="https://github.com/user-attachments/assets/77eea7f7-bad2-49fb-aef5-7a79246de309" />
 
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141507" src="https://github.com/user-attachments/assets/2dbdd97d-d8da-46a0-8be2-847274220d68" />
 
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141559" src="https://github.com/user-attachments/assets/7f3b7053-24c6-4569-8926-12957f12d9a0" />
+
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141752" src="https://github.com/user-attachments/assets/87d37c2c-a732-46cf-a842-6a69db320f6c" />
 
 ## Result :
- 
+
+Thus, The Programs are executed successfully
 
 
 
